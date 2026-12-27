@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="104" viewBox="0 0 410 104" role="img" aria-label="Connect on LinkedIn: Muhammad Musa Butt">
+<style>
+@keyframes run{to{stroke-dashoffset:-100}}
+@keyframes nudge{0%,60%,100%{transform:translateX(0)}75%{transform:translateX(9px)}}
+.run{animation:run 5s linear 0s infinite}.nudge{animation:nudge 2.5s ease-in-out 0s infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="g"><stop stop-color="#34d399"/><stop offset="1" stop-color="#d5f26b"/></linearGradient>
+<radialGradient id="glow" cx="1" cy=".5" r=".8"><stop stop-color="#34d399" stop-opacity=".22"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="2" y="2" width="406" height="100" rx="16" fill="#07110e" stroke="#1f3d34" stroke-width="2"/>
+<rect x="2" y="2" width="406" height="100" rx="16" fill="url(#glow)"/>
+<rect class="run" x="2" y="2" width="406" height="100" rx="16" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="22 78"/>
+<rect x="20" y="25" width="54" height="54" rx="13" fill="url(#g)"/><text x="47" y="61" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#07110e">in</text>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"><text x="92" y="48" font-size="21" font-weight="700" fill="#effaf5">Connect on LinkedIn</text>
+<text x="92" y="74" font-size="16.5" font-weight="600" fill="#d5f26b">Muhammad Musa Butt</text></g>
+<path class="nudge" d="M344 52H372M361 41L372 52L361 63" fill="none" stroke="#34d399" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
